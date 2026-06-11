@@ -1,11 +1,18 @@
+<<<<<<< HEAD
 * {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
+=======
+.imagen1 {
+width: 400px;
+height: 300px;
+>>>>>>> 574e520d46ed90dfd6ca2dadcea5d625e86c9967
 }
 
 body {
     background-color: lightblue;
+<<<<<<< HEAD
     padding: 15px;
     max-width: 1200px;
     width: 90%;
@@ -117,4 +124,21 @@ footer {
         grid-template-columns: 3fr 1fr;
     }
 
+=======
+}
+header {
+ color:red;
+ margin: auto;
+ text-align: center;
+}
+article {
+    color: red;
+}
+.contenedor-imagen {
+    display: flex;
+  justify-content: center;
+}
+.articulo {
+    text-align: center;
+>>>>>>> 574e520d46ed90dfd6ca2dadcea5d625e86c9967
 }
